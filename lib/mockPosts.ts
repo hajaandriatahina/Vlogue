@@ -1,0 +1,62 @@
+import { Post } from "@/types/post";
+
+export const CATEGORIES = [
+  "Toutes",
+  "Mathématiques",
+  "Informatique",
+  "Droit",
+  "Économie",
+  "Physique",
+  "Langues",
+] as const;
+
+export const mockPosts: Post[] = [
+  {
+    id: "1",
+    title: "Fiche de révision — Intégrales et primitives",
+    description: "Résumé complet du chapitre avec exemples corrigés, utile avant le partiel.",
+    category: "Mathématiques",
+    mediaType: "pdf",
+    thumbnailUrl: "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=600",
+    author: { id: "u1", name: "Fara R.", university: "Université d'Antananarivo" },
+    likes: 42,
+    comments: 8,
+    createdAt: "2026-07-05T10:00:00Z",
+  },
+  {
+    id: "2",
+    title: "Introduction aux structures de données",
+    description: "Vidéo pas à pas : piles, files, listes chaînées expliquées avec des schémas.",
+    category: "Informatique",
+    mediaType: "video",
+    thumbnailUrl: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600",
+    author: { id: "u2", name: "Njaka H.", university: "ESPA" },
+    likes: 67,
+    comments: 14,
+    createdAt: "2026-07-04T16:30:00Z",
+  },
+  {
+    id: "3",
+    title: "Notes manuscrites — Droit des obligations",
+    description: "Mes notes de cours annotées, chapitre sur la responsabilité contractuelle.",
+    category: "Droit",
+    mediaType: "image",
+    thumbnailUrl: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600",
+    author: { id: "u3", name: "Mialy T.", university: "Université de Toamasina" },
+    likes: 23,
+    comments: 5,
+    createdAt: "2026-07-03T09:15:00Z",
+  },
+  {
+    id: "4",
+    title: "Exercices corrigés — Microéconomie",
+    description: "15 exercices type examen avec correction détaillée, niveau L2.",
+    category: "Économie",
+    mediaType: "pdf",
+    thumbnailUrl: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600",
+    author: { id: "u4", name: "Tiana A.", university: "Université d'Antananarivo" },
+    likes: 31,
+    comments: 3,
+    createdAt: "2026-07-02T14:00:00Z",
+  },
+];
