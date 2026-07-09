@@ -20,11 +20,11 @@ export default function PostFeed() {
 
     // Filtre par recherche
     if (searchTerm.trim()) {
-      const term = searchTerm.toLowerCase();
+      const term = searchTerm.toLowerCase().trim();
       posts = posts.filter((post) =>
         post.title.toLowerCase().includes(term) ||
         post.description?.toLowerCase().includes(term) ||
-        post.author?.toLowerCase().includes(term)
+        post.author?.name?.toLowerCase().includes(term)   // ← FIXED
       );
     }
 
